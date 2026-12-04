@@ -106,7 +106,7 @@ fun GlassCard(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, cont
         colors = CardDefaults.cardColors(containerColor = Color.Transparent, contentColor = WarmWhite),
         border = BorderStroke(1.dp, Brush.linearGradient(listOf(Gold.copy(alpha = .55f), Violet.copy(alpha = .35f), Gold.copy(alpha = .15f)))),
     ) {
-        Box(Modifier.background(CardBrush).padding(16.dp)) { content() }
+        Box(Modifier.fillMaxWidth().background(CardBrush).padding(16.dp)) { content() }
     }
 }
 
