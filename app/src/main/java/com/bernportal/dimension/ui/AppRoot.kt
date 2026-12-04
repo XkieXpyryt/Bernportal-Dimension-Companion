@@ -101,7 +101,7 @@ private val drawerItems = listOf(
 
 private val titles = mapOf(
     "home" to "Bernportal Dimension", "fasting" to "Fasting Centre", "prayer" to "Prayer Centre", "nutrition" to "Nutrition",
-    "fitness" to "Fitness", "meditation" to "Bible Meditation", "sounds" to "Sounds & Frequencies", "companion" to "Dimension Companion",
+    "fitness" to "Fitness", "meditation" to "Bible Meditation", "sounds" to "Sounds", "companion" to "Companion",
     "myjourney" to "My Journey", "bible" to "Bible", "journey365" to "365-Day Journey", "journal" to "Journal", "calendar" to "Fasting Calendar",
     "reminders" to "Reminders", "community" to "Church & Community", "achievements" to "Achievements", "learning" to "Learning Centre",
     "workflow" to "Workflow Centre", "safety" to "Health & Safety", "profile" to "Profile", "settings" to "Settings",
@@ -163,6 +163,7 @@ private fun Main(act: MainActivity) {
     ) {
         Scaffold(
             containerColor = Color.Transparent,
+            contentColor = WarmWhite,
             topBar = {
                 TopAppBar(
                     title = { Text(titles[route.name] ?: titles[Nav.stack.lastOrNull { titles.containsKey(it.name) }?.name] ?: "", style = MaterialTheme.typography.titleLarge, color = GoldLight, maxLines = 1) },

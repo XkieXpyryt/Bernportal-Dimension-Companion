@@ -35,7 +35,7 @@ tap "Continue"; tap "I understand"; tap "Begin my journey"
 sleep 3; shot 01-home
 for t in Fasting Prayer Nutrition Fitness Meditate Sounds; do tap "$t"; sleep 2; shot "02-$t"; done
 tap "Fasting"; tap "Normal fast (water only)"; shot 03-fast-detail; adb shell input keyevent 4; sleep 1
-tap "Prayer"; tap "Opening of the spiritual eyes"; sleep 2; shot 04-prayer-detail; adb shell input keyevent 4; sleep 1
+tap "Prayer"; tap "Morning dedication"; sleep 2; shot 04-prayer-detail; adb shell input keyevent 4; sleep 1
 tap "Sounds"; tap "Library"; tap "Gentle rain"; sleep 3; shot 05-sound-playing; tap "Gentle rain"; sleep 1
 tap "Menu"; sleep 1; shot 06-drawer; tap "Bible (KJV)"; sleep 4; shot 07-bible
 tap "Menu"; tap "Dimension Companion"; sleep 2; shot 08-companion

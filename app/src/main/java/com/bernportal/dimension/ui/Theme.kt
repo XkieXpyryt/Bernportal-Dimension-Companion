@@ -74,12 +74,12 @@ private val Serif = FontFamily.Serif
 
 val BdcTypography = Typography(
     headlineLarge = TextStyle(fontFamily = Serif, fontWeight = FontWeight.Bold, fontSize = 30.sp, color = GoldLight),
-    headlineMedium = TextStyle(fontFamily = Serif, fontWeight = FontWeight.Bold, fontSize = 24.sp),
-    headlineSmall = TextStyle(fontFamily = Serif, fontWeight = FontWeight.SemiBold, fontSize = 20.sp),
-    titleLarge = TextStyle(fontFamily = Serif, fontWeight = FontWeight.SemiBold, fontSize = 19.sp),
-    titleMedium = TextStyle(fontWeight = FontWeight.SemiBold, fontSize = 16.sp),
-    bodyLarge = TextStyle(fontSize = 16.sp, lineHeight = 24.sp),
-    bodyMedium = TextStyle(fontSize = 14.sp, lineHeight = 21.sp),
+    headlineMedium = TextStyle(fontFamily = Serif, fontWeight = FontWeight.Bold, fontSize = 24.sp, color = WarmWhite),
+    headlineSmall = TextStyle(fontFamily = Serif, fontWeight = FontWeight.SemiBold, fontSize = 20.sp, color = WarmWhite),
+    titleLarge = TextStyle(fontFamily = Serif, fontWeight = FontWeight.SemiBold, fontSize = 19.sp, color = WarmWhite),
+    titleMedium = TextStyle(fontWeight = FontWeight.SemiBold, fontSize = 16.sp, color = WarmWhite),
+    bodyLarge = TextStyle(fontSize = 16.sp, lineHeight = 24.sp, color = WarmWhite),
+    bodyMedium = TextStyle(fontSize = 14.sp, lineHeight = 21.sp, color = WarmWhite),
     labelLarge = TextStyle(fontWeight = FontWeight.SemiBold, fontSize = 14.sp),
 )
 
@@ -103,7 +103,7 @@ fun GlassCard(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, cont
     Card(
         modifier = if (onClick != null) m.clickable { onClick() } else m,
         shape = RoundedCornerShape(20.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.Transparent),
+        colors = CardDefaults.cardColors(containerColor = Color.Transparent, contentColor = WarmWhite),
         border = BorderStroke(1.dp, Brush.linearGradient(listOf(Gold.copy(alpha = .55f), Violet.copy(alpha = .35f), Gold.copy(alpha = .15f)))),
     ) {
         Box(Modifier.background(CardBrush).padding(16.dp)) { content() }
